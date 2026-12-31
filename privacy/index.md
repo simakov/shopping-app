@@ -101,4 +101,4 @@ lang: ru
 
 ## Контакты
 
-Вопросы о приложении и этой политике: [shoppingapp@list.ru](mailto:shoppingapp@list.ru)
+Вопросы о приложении и этой политике: [support@kupitspisok.ru](mailto:support@kupitspisok.ru)

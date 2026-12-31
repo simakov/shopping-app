@@ -101,4 +101,4 @@ A new version is published on this page with a new date at the top.
 
 ## Contact
 
-Questions about the app or this policy: [shoppingapp@list.ru](mailto:shoppingapp@list.ru)
+Questions about the app or this policy: [support@kupitspisok.ru](mailto:support@kupitspisok.ru)
